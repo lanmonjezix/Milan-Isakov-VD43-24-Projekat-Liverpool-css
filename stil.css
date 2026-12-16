@@ -18,7 +18,7 @@ header nav a:hover { background-color: darkred; color: khaki; border-top: 4px so
 main { width: 80%; margin: 30px auto; background-color: white; padding: 25px 35px; border: 1px solid white; border-left: 8px solid crimson; box-shadow: 0 3px 10px gray; }
 
 footer { background-color: black; color: khaki; text-align: center; padding: 15px; border-top: 5px solid crimson; font-family: Arial; }
-footer p { margin: 0; }
+footer p { margin-bottom: 0; }
 
  ol li { color: crimson; font-weight: bold; }
 
